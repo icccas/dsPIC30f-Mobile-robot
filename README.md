@@ -1,5 +1,7 @@
 # dsPIC30F Mobile Robot
-
+> **Course:** Applied Electronics (4th Year, BSc)  
+> **Timeline:** Spring 2026  
+> **Tools:** Altium Designer, MPLAB XC16 (C)
 Custom PCB designed in **Altium Designer** and C firmware developed in **MPLAB XC16** for a Bluetooth-controlled mobile robot based on the **dsPIC30F4013** microcontroller.
 
 ## Hardware & PCB Design
